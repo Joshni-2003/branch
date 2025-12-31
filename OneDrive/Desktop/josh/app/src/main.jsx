@@ -13,6 +13,8 @@ import { CustomSpinner } from './components/customspinner.jsx';
 // import Fetch, { Rendering } from './components/FetchProducts.jsx';
 import Fetch from './components/FetchProducts.jsx'
 import Component from './components/classBased.jsx';
+import Render from './components/conditionalrendering.jsx';
+import Counter from './components/Counter.jsx';
 
 // let loading=true
 let isloading=false
@@ -30,7 +32,8 @@ createRoot(document.getElementById('root')).render(
     <fetch/>
   } */}
   {/* {isloading?<CustomSpinner/>:<Fetch/>} */}
-  <Component/>
-  
+  {/* <Component/> */}
+  {/* <Render/> */}
+  <Counter/>
   </>
 )

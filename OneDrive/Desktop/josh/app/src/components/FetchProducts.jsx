@@ -2,16 +2,6 @@
 
 let data=""
 
-
-
-
-
-
-
-
-
-
-
 await fetch("https://fakestoreapi.com/products")
 .then(res=>res.json())
 .then(json=>{
@@ -22,13 +12,6 @@ console.log(data)
 import CustomCard from "./customcard"
 import { CustomSpinner } from "./customspinner"
 import "./customstyles.css"
-
-
-
-
-
-
-
 
 
 export function Rendering(){
