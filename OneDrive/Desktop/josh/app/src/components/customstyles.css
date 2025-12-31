@@ -1,0 +1,10 @@
+.card{
+  width: 300px;
+  height: 300px;
+  border: 1px solid black;
+  border-radius: 2px;
+}
+.cardcontainer{
+  display: flex;
+  flex-wrap: wrap;
+}
