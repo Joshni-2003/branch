@@ -1,6 +1,17 @@
 
 
 let data=""
+
+
+
+
+
+
+
+
+
+
+
 await fetch("https://fakestoreapi.com/products")
 .then(res=>res.json())
 .then(json=>{
@@ -9,7 +20,25 @@ await fetch("https://fakestoreapi.com/products")
 
 console.log(data)
 import CustomCard from "./customcard"
+import { CustomSpinner } from "./customspinner"
 import "./customstyles.css"
+
+
+
+
+
+
+
+
+
+export function Rendering(){
+    return(
+        <div>
+            {data==""?<CustomSpinner/>:<Fetch/>}
+        </div>
+    )
+}
+
 function Fetch(){
     return(
         <div className="cardcontainer">

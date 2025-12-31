@@ -10,14 +10,27 @@ import CustomNavbar from './components/Navbar.jsx';
 import { Carousel } from 'bootstrap';
 import CustomCarousel from './components/Carousels.jsx';
 import { CustomSpinner } from './components/customspinner.jsx';
-import Fetch from './components/FetchProducts.jsx';
+// import Fetch, { Rendering } from './components/FetchProducts.jsx';
+import Fetch from './components/FetchProducts.jsx'
+import Component from './components/classBased.jsx';
 
+// let loading=true
+let isloading=false
 createRoot(document.getElementById('root')).render(
   <>
-  <CustomNavbar/>
-  <CustomSpinner/>
-  <CustomCarousel/>
-  <Fetch/>
+  {/* <CustomNavbar/> */}
+  {/* <CustomCarousel/> */}
+  {/* <CustomSpinner/> */}
+  {/* <Rendering/> */}
+  
+  {/* <Fetch/> */}
+  {/* if(loading){
+    <CustomSpinner/>
+  }else{
+    <fetch/>
+  } */}
+  {/* {isloading?<CustomSpinner/>:<Fetch/>} */}
+  <Component/>
   
   </>
 )
