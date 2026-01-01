@@ -14,6 +14,7 @@ import { CustomSpinner } from './components/customspinner.jsx';
 import Fetch from './components/FetchProducts.jsx'
 import Component from './components/classBased.jsx';
 import Render from './components/conditionalrendering.jsx';
+import Count from './components/count.jsx';
 import Counter from './components/Counter.jsx';
 
 // let loading=true
@@ -35,5 +36,6 @@ createRoot(document.getElementById('root')).render(
   {/* <Component/> */}
   {/* <Render/> */}
   <Counter/>
+  {/* <Count/> */}
   </>
 )

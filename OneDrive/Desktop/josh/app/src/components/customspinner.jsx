@@ -1,6 +1,12 @@
+import React from 'react'
 import { DNA } from 'react-loader-spinner'
 
-export function CustomSpinner() {
+export class CustomSpinner extends React.Component {
+  componentWillUnmount(){
+    // alert("expired")
+    console.log("expired")
+  }
+  render(){
   return (
     <div style={{display:"flex",justifyContent:"center",alignItems:"center"}}>
     <DNA
@@ -13,4 +19,4 @@ wrapperClass="dna-wrapper"
 />
   </div>
   )
-}
+}}
