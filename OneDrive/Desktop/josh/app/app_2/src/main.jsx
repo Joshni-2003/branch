@@ -18,6 +18,6 @@ createRoot(document.getElementById('root')).render(
   {/* <Counter/> */}
   {/* <Toggle/> */}
   {/* <Stopwatch/> */}
-  <StopWatch/>
+  {/* <StopWatch/> */}
   </StrictMode>,
 )
